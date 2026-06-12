@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_fizz_buzz",
+  "source_file": "sas_recipe-fizz-buzz.sas",
+  "source_blob_sha": "148eb05af40d35b58459df8237149816d3d4a9fe",
+  "source_commit": "5651279e2c17be5ac7d9b837cfa87b793e5f587c",
+  "tier": "real_data",
+  "notes": "FizzBuzz recipe (data _null_ with a do-loop 1..100, mod(), if/else-if/else, PUT to the log). Self-contained: no external data, libnames, or paths, so script.sas is the repo file verbatim. autoexec only adds options obs=100. Output is written to the SAS log (data _null_, 0 rows/0 columns); listing is empty by design."
+}
